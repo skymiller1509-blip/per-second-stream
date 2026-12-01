@@ -4,16 +4,24 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Per-Second Freelancer Stream — tUSD8 on Aevum</title>
-    <script type="module" crossorigin src="/assets/index-egsFUw2j.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DmgHF5ge.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Mountains+of+Christmas:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/index-DNg0Vkxi.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-n0J5aB5e.css">
   </head>
   <body>
+    <div id="snow" aria-hidden="true"></div>
     <main>
-      <h1>Per-Second Freelancer Stream</h1>
+      <h1><span class="tree">❄</span> Per-Second Freelancer Stream <span class="tree">❄</span></h1>
       <p class="sub">
         A freelancer's pay streams every second in tUSD8, on Aevum testnet
         (chain 44005). Built for the Aevum Builder Challenge #1 (QDay).
       </p>
+      <p class="merry">Merry Christmas! Every second, a little pay lands under the tree.</p>
 
       <section id="contract-box">
         <label>
@@ -27,6 +35,7 @@
       <section id="wallet-box">
         <button id="connect">Connect wallet</button>
         <button id="add-network">Add Aevum testnet to wallet</button>
+        <button id="sound-toggle">🔊 Sound on</button>
         <div id="wallet-info" class="muted">Not connected.</div>
         <div id="balances" class="muted"></div>
       </section>
