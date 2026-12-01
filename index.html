@@ -10,8 +10,8 @@
       href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Mountains+of+Christmas:wght@700&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="/per-second-stream/assets/index-DpNDMkb_.js"></script>
-    <link rel="stylesheet" crossorigin href="/per-second-stream/assets/index-CDf3ttlb.css">
+    <script type="module" crossorigin src="/per-second-stream/assets/index-FMPrzxwu.js"></script>
+    <link rel="stylesheet" crossorigin href="/per-second-stream/assets/index-x3LxpJV4.css">
   </head>
   <body>
     <div id="snow" aria-hidden="true"></div>
@@ -53,8 +53,13 @@
         </label>
         <label>
           Duration (hours)
-          <input id="duration-hours" type="number" min="0" step="0.25" placeholder="1" />
+          <input id="duration-hours" type="number" min="0" step="any" placeholder="1" />
         </label>
+        <div class="presets">
+          <button type="button" id="preset-30s">30 seconds</button>
+          <button type="button" id="preset-90s">90 seconds</button>
+          <button type="button" id="preset-5m">5 minutes</button>
+        </div>
         <div id="deposit-preview" class="muted"></div>
         <button id="approve">1. Approve tUSD8</button>
         <button id="create">2. Start stream</button>
